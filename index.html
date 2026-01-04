@@ -1,0 +1,683 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Analytics Dashboard</title>
+    <meta property="og:image" content="https://bolt.new/static/og_default.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://bolt.new/static/og_default.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+  <body>
+    <div class="dashboard">
+      <aside class="sidebar">
+        <div class="sidebar-header">
+          <div class="logo">
+            <div class="logo-icon">C</div>
+          </div>
+        </div>
+
+        <nav class="sidebar-nav">
+          <div class="nav-section">
+            <div class="sidebar-brand">
+              <span>Codename.com</span>
+              <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
+                <path d="M3 4.5L6 7.5L9 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+          </div>
+
+          <div class="nav-section">
+            <a href="#" class="nav-item">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                <path d="M8 3L9.5 6.5L13 7L10 10L11 14L8 12L5 14L6 10L3 7L6.5 6.5L8 3Z" stroke="currentColor" stroke-width="1.5"/>
+              </svg>
+              <span>Starred</span>
+            </a>
+            <a href="#" class="nav-item">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                <path d="M8 12V8M8 5V5.01M14 8C14 11.3137 11.3137 14 8 14C4.68629 14 2 11.3137 2 8C2 4.68629 4.68629 2 8 2C11.3137 2 14 4.68629 14 8Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+              <span>Recent</span>
+            </a>
+            <a href="#" class="nav-item">
+              <span>Sales list</span>
+            </a>
+            <a href="#" class="nav-item">
+              <span>Goals</span>
+            </a>
+            <a href="#" class="nav-item active">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                <rect x="2" y="2" width="5" height="5" rx="1" fill="white" stroke="white" stroke-width="1.5"/>
+                <rect x="9" y="2" width="5" height="5" rx="1" stroke="currentColor" stroke-width="1.5"/>
+                <rect x="2" y="9" width="5" height="5" rx="1" stroke="currentColor" stroke-width="1.5"/>
+                <rect x="9" y="9" width="5" height="5" rx="1" stroke="currentColor" stroke-width="1.5"/>
+              </svg>
+              <span>Dashboard</span>
+              <button class="add-btn">+</button>
+            </a>
+          </div>
+
+          <div class="nav-section">
+            <div class="nav-item submenu-item">
+              <span>Codename</span>
+            </div>
+            <div class="nav-submenu">
+              <div class="nav-item expandable">
+                <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
+                  <path d="M4.5 3L7.5 6L4.5 9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                </svg>
+                <span>Shared with me</span>
+              </div>
+              <div class="nav-submenu-items">
+                <a href="#" class="nav-item">Cargo2go</a>
+                <a href="#" class="nav-item">
+                  <span>Cloudz3r</span>
+                  <span class="badge">2</span>
+                </a>
+                <a href="#" class="nav-item">Idioma</a>
+                <a href="#" class="nav-item">Syllables</a>
+                <a href="#" class="nav-item">x-Qb</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="nav-section">
+            <div class="nav-item expandable">
+              <span>Reports</span>
+              <button class="add-btn">+</button>
+            </div>
+            <div class="nav-submenu">
+              <div class="nav-item expandable">
+                <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
+                  <path d="M4.5 3L7.5 6L4.5 9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                </svg>
+                <span>Share with me</span>
+              </div>
+              <div class="nav-submenu-items">
+                <a href="#" class="nav-item">Deals by user</a>
+                <a href="#" class="nav-item">Deal duration</a>
+              </div>
+              <div class="nav-item expandable">
+                <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
+                  <path d="M4.5 3L7.5 6L4.5 9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                </svg>
+                <span>My reports</span>
+              </div>
+              <div class="nav-submenu-items">
+                <a href="#" class="nav-item">Emails received</a>
+                <a href="#" class="nav-item">Deal duration</a>
+                <a href="#" class="nav-item active-report">New report</a>
+                <a href="#" class="nav-item">
+                  <span>Analytics</span>
+                  <span class="badge">2</span>
+                </a>
+              </div>
+            </div>
+            <a href="#" class="nav-item manage-folders">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                <path d="M6 2L7 4H13C13.5523 4 14 4.44772 14 5V12C14 12.5523 13.5523 13 13 13H3C2.44772 13 2 12.5523 2 12V3C2 2.44772 2.44772 2 3 2H6Z" stroke="currentColor" stroke-width="1.5"/>
+              </svg>
+              <span>Manage folders</span>
+            </a>
+          </div>
+        </nav>
+
+        <div class="sidebar-footer">
+          <button class="icon-btn">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+              <circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M10 6V10L12 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </button>
+          <button class="icon-btn">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+              <circle cx="10" cy="10" r="2" fill="currentColor"/>
+              <circle cx="10" cy="4" r="2" fill="currentColor"/>
+              <circle cx="10" cy="16" r="2" fill="currentColor"/>
+            </svg>
+          </button>
+        </div>
+      </aside>
+
+      <main class="main-content">
+        <header class="top-header">
+          <div class="search-bar">
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+              <circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M12.5 12.5L16 16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+            <input type="text" placeholder='Try searching "insights"'>
+          </div>
+          <div class="header-actions">
+            <button class="icon-btn">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                <rect x="3" y="3" width="4" height="4" stroke="currentColor" stroke-width="1.5"/>
+                <rect x="3" y="13" width="4" height="4" stroke="currentColor" stroke-width="1.5"/>
+                <rect x="13" y="3" width="4" height="4" stroke="currentColor" stroke-width="1.5"/>
+                <rect x="13" y="13" width="4" height="4" stroke="currentColor" stroke-width="1.5"/>
+              </svg>
+            </button>
+            <div class="avatar-btn">
+              <div class="avatar-gradient"></div>
+            </div>
+            <button class="add-btn-round">+</button>
+          </div>
+        </header>
+
+        <div class="report-header">
+          <div class="report-title-section">
+            <button class="icon-btn">+</button>
+            <div class="collaborators">
+              <div class="avatar" data-name="Armin A.">
+                <img src="https://i.pravatar.cc/40?img=1" alt="Armin A.">
+              </div>
+              <div class="avatar" data-name="Eren Y.">
+                <img src="https://i.pravatar.cc/40?img=2" alt="Eren Y.">
+              </div>
+              <div class="avatar" data-name="Mikasa A.">
+                <img src="https://i.pravatar.cc/40?img=5" alt="Mikasa A.">
+              </div>
+              <button class="avatar-add">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                  <circle cx="8" cy="8" r="7" fill="white" stroke="#e0e0e0"/>
+                  <path d="M8 4V12M4 8H12" stroke="currentColor" stroke-width="1.5"/>
+                </svg>
+              </button>
+            </div>
+            <h1>New report</h1>
+          </div>
+          <div class="report-actions">
+            <button class="icon-btn">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                <path d="M4 7H16M4 13H16" stroke="currentColor" stroke-width="1.5"/>
+              </svg>
+            </button>
+            <button class="icon-btn">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                <path d="M10 4V16M16 10L10 16L4 10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </button>
+            <button class="icon-btn">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                <path d="M16 10V14C16 15.1046 15.1046 16 14 16H6C4.89543 16 4 15.1046 4 14V10M12 6L8 2M8 2L4 6M8 2V12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="timeframe-section">
+          <div class="timeframe-toggle">
+            <span class="toggle-icon">⚫</span>
+            <span>Timeframe</span>
+          </div>
+          <div class="date-range">
+            <span>Sep 1 - Nov 30, 2023</span>
+            <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
+              <path d="M3 4.5L6 7.5L9 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+        </div>
+
+        <div class="revenue-section">
+          <div class="revenue-card">
+            <h2>Revenue</h2>
+            <div class="revenue-amount">
+              <span class="main-amount">$528,976</span>
+              <span class="decimal">.82</span>
+              <span class="percentage negative">-7.9%</span>
+              <span class="comparison">$27,335.04</span>
+            </div>
+            <div class="revenue-comparison">
+              vs prev. $601,641,173 Jun 1 - Aug 31, 2023
+              <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
+                <path d="M3 4.5L6 7.5L9 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+          </div>
+
+          <div class="stats-cards">
+            <div class="stat-card">
+              <div class="stat-label">Top sales</div>
+              <div class="stat-value">72</div>
+              <div class="stat-user">
+                <img src="https://i.pravatar.cc/24?img=5" alt="Mikasa">
+                <span>Mikasa</span>
+                <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
+                  <path d="M4 6H8M6 4V8" stroke="currentColor" stroke-width="1.5"/>
+                </svg>
+              </div>
+            </div>
+
+            <div class="stat-card dark">
+              <div class="stat-header">
+                <span class="stat-label">Best deal</span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                  <path d="M8 3L9.5 6.5L13 7L10 10L11 14L8 12L5 14L6 10L3 7L6.5 6.5L8 3Z" stroke="white" stroke-width="1.5"/>
+                </svg>
+              </div>
+              <div class="stat-value white">$4k</div>
+              <div class="stat-company">
+                <span>Rolf Inc.</span>
+                <button class="info-btn">i</button>
+              </div>
+            </div>
+
+            <div class="stat-card">
+              <div class="stat-label">Deals</div>
+              <div class="stat-value">5</div>
+              <div class="stat-change positive">
+                <span>↗ 7.9%</span>
+              </div>
+            </div>
+
+            <div class="stat-card pink-border">
+              <div class="stat-label">Value</div>
+              <div class="stat-value">$288k</div>
+              <div class="stat-change positive">
+                <span>↗ 7.9%</span>
+              </div>
+            </div>
+
+            <div class="stat-card">
+              <div class="stat-label">Win rate</div>
+              <div class="stat-value">41%</div>
+              <div class="stat-change positive">
+                <span>↗ 1.2%</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="user-stats">
+          <div class="user-stat-item">
+            <img src="https://i.pravatar.cc/32?img=1" alt="User">
+            <span class="amount">$209,633</span>
+            <span class="percentage">39.63%</span>
+          </div>
+          <div class="user-stat-item">
+            <img src="https://i.pravatar.cc/32?img=5" alt="User">
+            <span class="amount">$156,841</span>
+            <span class="percentage">29.65%</span>
+          </div>
+          <div class="user-stat-item">
+            <img src="https://i.pravatar.cc/32?img=2" alt="User">
+            <span class="amount">$117,115</span>
+            <span class="percentage">22.14%</span>
+          </div>
+          <div class="user-stat-item">
+            <img src="https://i.pravatar.cc/32?img=3" alt="User">
+            <span class="amount">$45,386</span>
+            <span class="percentage">8.58%</span>
+          </div>
+          <button class="details-btn">Details</button>
+        </div>
+
+        <div class="data-section">
+          <div class="left-column">
+            <div class="filters-bar">
+              <button class="filter-btn">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                  <path d="M2 4H14M4 8H12M6 12H10" stroke="currentColor" stroke-width="1.5"/>
+                </svg>
+              </button>
+              <button class="filter-btn">
+                <span>Filters</span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                  <path d="M2 4H14L10 9V13L6 15V9L2 4Z" stroke="currentColor" stroke-width="1.5"/>
+                </svg>
+              </button>
+              <button class="filter-btn">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                  <rect x="2" y="2" width="4" height="4" stroke="currentColor" stroke-width="1.5"/>
+                  <rect x="2" y="10" width="4" height="4" stroke="currentColor" stroke-width="1.5"/>
+                  <rect x="10" y="2" width="4" height="4" stroke="currentColor" stroke-width="1.5"/>
+                </svg>
+              </button>
+              <button class="filter-btn">
+                <span>Filters</span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                  <path d="M2 4H14L10 9V13L6 15V9L2 4Z" stroke="currentColor" stroke-width="1.5"/>
+                </svg>
+              </button>
+            </div>
+
+            <div class="platform-list">
+              <div class="platform-item">
+                <div class="platform-icon dribbble">
+                  <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                    <circle cx="10" cy="10" r="8" stroke="white" stroke-width="1.5"/>
+                  </svg>
+                </div>
+                <span class="platform-name">Dribbble</span>
+                <span class="platform-amount">$227,459</span>
+                <span class="platform-percent">43%</span>
+              </div>
+
+              <div class="platform-item">
+                <div class="platform-icon instagram">
+                  <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                    <rect x="4" y="4" width="12" height="12" rx="3" stroke="white" stroke-width="1.5"/>
+                    <circle cx="10" cy="10" r="3" stroke="white" stroke-width="1.5"/>
+                  </svg>
+                </div>
+                <span class="platform-name">Instagram</span>
+                <span class="platform-amount">$142,823</span>
+                <span class="platform-percent">27%</span>
+              </div>
+
+              <div class="platform-item">
+                <div class="platform-icon behance">Be</div>
+                <span class="platform-name">Behance</span>
+                <span class="platform-amount">$89,935</span>
+                <span class="platform-percent">17%</span>
+              </div>
+
+              <div class="platform-item">
+                <div class="platform-icon google">G</div>
+                <span class="platform-name">Google</span>
+                <span class="platform-amount">$37,028</span>
+                <span class="platform-percent">7%</span>
+              </div>
+            </div>
+
+            <div class="platform-chart">
+              <div class="chart-header">
+                <div class="chart-title">
+                  <div class="platform-icon-small dribbble">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                      <circle cx="8" cy="8" r="6" stroke="white" stroke-width="1.5"/>
+                    </svg>
+                  </div>
+                  <span>Platform value</span>
+                  <span class="platform-name-small">Dribbble</span>
+                  <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
+                    <path d="M3 4.5L6 7.5L9 4.5" stroke="currentColor" stroke-width="1.5"/>
+                  </svg>
+                </div>
+              </div>
+              <div class="chart-content">
+                <div class="chart-main">
+                  <div class="chart-metric">
+                    <span class="metric-label">Revenue</span>
+                    <span class="metric-value">$18,552</span>
+                  </div>
+                  <div class="chart-metric">
+                    <span class="metric-label">Leads</span>
+                    <span class="metric-value">373</span>
+                    <span class="metric-compare">97,276</span>
+                  </div>
+                  <div class="chart-metric">
+                    <span class="metric-label">Win/Loss</span>
+                    <span class="metric-value">16%</span>
+                    <span class="metric-compare">51/318</span>
+                  </div>
+                </div>
+                <div class="chart-bars">
+                  <div class="bar-group">
+                    <div class="bar" style="height: 60%"></div>
+                    <div class="badge-amount">$11,635</div>
+                    <div class="bar-avatars">
+                      <img src="https://i.pravatar.cc/16?img=1" alt="">
+                      <img src="https://i.pravatar.cc/16?img=2" alt="">
+                      <img src="https://i.pravatar.cc/16?img=3" alt="">
+                    </div>
+                  </div>
+                  <div class="bar-group">
+                    <div class="bar" style="height: 40%"></div>
+                    <div class="bar-avatars">
+                      <img src="https://i.pravatar.cc/16?img=4" alt="">
+                      <img src="https://i.pravatar.cc/16?img=5" alt="">
+                    </div>
+                  </div>
+                  <div class="bar-group">
+                    <div class="bar" style="height: 50%"></div>
+                    <div class="bar-avatars">
+                      <img src="https://i.pravatar.cc/16?img=6" alt="">
+                    </div>
+                  </div>
+                  <div class="bar-group">
+                    <div class="badge-amount pink">$9,288</div>
+                    <div class="bar" style="height: 80%"></div>
+                    <div class="bar-avatars">
+                      <img src="https://i.pravatar.cc/16?img=7" alt="">
+                      <img src="https://i.pravatar.cc/16?img=8" alt="">
+                    </div>
+                  </div>
+                  <div class="bar-group">
+                    <div class="bar light" style="height: 45%"></div>
+                    <div class="bar-avatars">
+                      <img src="https://i.pravatar.cc/16?img=9" alt="">
+                      <img src="https://i.pravatar.cc/16?img=10" alt="">
+                    </div>
+                  </div>
+                  <div class="bar-group">
+                    <div class="bar light" style="height: 55%"></div>
+                    <div class="bar-avatars">
+                      <img src="https://i.pravatar.cc/16?img=11" alt="">
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="deals-card">
+              <div class="deals-icons">
+                <div class="icon-item">
+                  <div class="platform-icon dribbble">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                      <circle cx="8" cy="8" r="6" stroke="white" stroke-width="1.5"/>
+                    </svg>
+                  </div>
+                </div>
+                <div class="icon-item">
+                  <div class="platform-icon behance">Be</div>
+                </div>
+                <div class="icon-item">
+                  <div class="platform-icon google">G</div>
+                </div>
+                <div class="icon-item">
+                  <div class="platform-icon instagram">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                      <rect x="3" y="3" width="10" height="10" rx="2" stroke="white" stroke-width="1.5"/>
+                    </svg>
+                  </div>
+                </div>
+              </div>
+              <div class="deals-info">
+                <span class="deals-label">Deals amount</span>
+                <span class="deals-sublabel">by referrer category</span>
+                <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
+                  <path d="M3 4.5L6 7.5L9 4.5" stroke="currentColor" stroke-width="1.5"/>
+                </svg>
+              </div>
+            </div>
+          </div>
+
+          <div class="right-column">
+            <div class="data-table">
+              <div class="table-header">
+                <div class="th">Sales</div>
+                <div class="th">Revenue</div>
+                <div class="th">Leads</div>
+                <div class="th">KPI</div>
+                <div class="th">W/L</div>
+              </div>
+              <div class="table-row">
+                <div class="td user-cell">
+                  <img src="https://i.pravatar.cc/32?img=1" alt="Armin A.">
+                  <span>Armin A.</span>
+                </div>
+                <div class="td">$209,633</div>
+                <div class="td">
+                  <span class="badge-dark">441</span>
+                  <span>118</span>
+                </div>
+                <div class="td">0.84</div>
+                <div class="td">
+                  <span>31%</span>
+                  <span class="badge-dark">12</span>
+                  <span>29</span>
+                </div>
+              </div>
+              <div class="table-row">
+                <div class="td user-cell">
+                  <img src="https://i.pravatar.cc/32?img=5" alt="Mikasa A.">
+                  <span>Mikasa A.</span>
+                </div>
+                <div class="td">$156,841</div>
+                <div class="td">
+                  <span class="badge-dark">574</span>
+                  <span>103</span>
+                </div>
+                <div class="td">0.89</div>
+                <div class="td">
+                  <span>39%</span>
+                  <span class="badge-dark">21</span>
+                  <span>33</span>
+                  <button class="remove-btn">×</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="metrics-row">
+              <div class="metric-card">
+                <div class="metric-title">Top sales</div>
+              </div>
+              <div class="metric-card">
+                <div class="metric-title">Sales streak</div>
+              </div>
+              <div class="metric-card">
+                <div class="metric-title">Top review</div>
+              </div>
+            </div>
+
+            <div class="platforms-work-card">
+              <div class="card-header">
+                <span>Work with platforms</span>
+                <span class="amount-badge pink">$156,841</span>
+              </div>
+              <div class="platform-row">
+                <div class="platform-icon dribbble">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                    <circle cx="8" cy="8" r="6" stroke="white" stroke-width="1.5"/>
+                  </svg>
+                </div>
+                <span class="platform-name">Dribbble</span>
+                <div class="platform-stats">
+                  <span class="stat-item">28.1%</span>
+                  <span class="stat-value">$44,072</span>
+                </div>
+              </div>
+              <div class="platform-row">
+                <div class="platform-icon instagram">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                    <rect x="3" y="3" width="10" height="10" rx="2" stroke="white" stroke-width="1.5"/>
+                  </svg>
+                </div>
+                <span class="platform-name">Instagram</span>
+                <div class="platform-stats">
+                  <span class="stat-item">14.1%</span>
+                </div>
+              </div>
+              <div class="platform-row">
+                <div class="platform-icon google">G</div>
+                <span class="platform-name">Google</span>
+                <div class="platform-stats">
+                  <span class="stat-item">5.4%</span>
+                  <span class="stat-value">$8,469</span>
+                </div>
+              </div>
+              <div class="platform-row">
+                <div class="platform-icon other">●</div>
+                <span class="platform-name">Other</span>
+                <div class="platform-stats">
+                  <span class="stat-item">7.1%</span>
+                  <span class="stat-value">$11,135</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="sales-dynamic-card">
+              <div class="card-header">
+                <span>Sales dynamic</span>
+                <button class="expand-btn">↗</button>
+              </div>
+              <div class="sales-stats">
+                <div class="sales-stat">
+                  <span class="stat-value">45.3%</span>
+                  <span class="stat-compare">$71,048</span>
+                </div>
+              </div>
+              <div class="chart-timeline">
+                <span>W 5</span>
+                <span>W 6</span>
+                <span>W 7</span>
+                <span>W 8</span>
+                <span>W 9</span>
+                <span>W 11</span>
+              </div>
+              <div class="chart-graph">
+                <svg viewBox="0 0 400 100" preserveAspectRatio="none">
+                  <polyline
+                    points="0,60 50,50 100,45 150,55 200,40 250,35 300,45 350,38 400,35"
+                    fill="none"
+                    stroke="#E83E8C"
+                    stroke-width="2"
+                  />
+                  <polyline
+                    points="0,70 50,65 100,60 150,68 200,55 250,50 300,58 350,52 400,48"
+                    fill="none"
+                    stroke="#6C63FF"
+                    stroke-width="2"
+                  />
+                  <polyline
+                    points="0,80 50,78 100,75 150,80 200,70 250,68 300,72 350,68 400,65"
+                    fill="none"
+                    stroke="#4ECDC4"
+                    stroke-width="2"
+                  />
+                </svg>
+                <div class="chart-markers">
+                  <div class="marker" style="left: 55%; top: 45%">
+                    <div class="marker-dot pink"></div>
+                  </div>
+                  <div class="marker" style="left: 75%; top: 38%">
+                    <div class="marker-dot purple"></div>
+                  </div>
+                  <div class="marker" style="left: 90%; top: 50%">
+                    <div class="marker-dot teal"></div>
+                  </div>
+                </div>
+              </div>
+              <div class="chart-footer">
+                <div class="table-row mini">
+                  <div class="td user-cell">
+                    <img src="https://i.pravatar.cc/24?img=2" alt="Eren Y.">
+                    <span>Eren Y.</span>
+                  </div>
+                  <div class="td">$117,115</div>
+                  <div class="td">
+                    <span class="badge-dark small">22</span>
+                    <span>84</span>
+                  </div>
+                  <div class="td">0.79</div>
+                  <div class="td">
+                    <span>32%</span>
+                    <span class="badge-dark small">6</span>
+                    <span>15</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+
+   <script src="./script.js" defer></script>
+
+  </body>
+</html>
